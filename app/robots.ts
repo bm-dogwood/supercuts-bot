@@ -1,6 +1,6 @@
 // src/app/robots.ts
 import { MetadataRoute } from "next";
-import { SITE_CONFIG } from "./lib/seo-data";
+import { SITE_CONFIG } from "@/lib/seo-data";
 
 export default function robots(): MetadataRoute.Robots {
   return {

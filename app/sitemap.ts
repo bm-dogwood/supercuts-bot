@@ -2,7 +2,7 @@
 // Auto-generated sitemap submitted to Google Search Console
 
 import { MetadataRoute } from "next";
-import { SEO_PAGES, SITE_CONFIG } from "./lib/seo-data";
+import { SEO_PAGES, SITE_CONFIG } from "@/lib/seo-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.url;
